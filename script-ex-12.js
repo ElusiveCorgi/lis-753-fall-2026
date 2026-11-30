@@ -34,7 +34,6 @@ form.addEventListener("submit", function(event) {
 
     const name = document.querySelector("#registration-name").value;
     const program = document.querySelector("#registration-program").value;
-''
     const message = "Thank you, " + name + ", for registering for " + program + "!";
 
     console.log(message);
