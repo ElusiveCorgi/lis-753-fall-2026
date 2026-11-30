@@ -156,6 +156,18 @@ div {
   gap: 8px;
 }
 
+#program-details {
+  background-color: #1800a3;
+  padding: 10px 20px;
+  border: 1px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+
+
 .radio-row {
   display: flex;
   flex-direction: row !important;
