@@ -134,10 +134,6 @@ h3 {
   color: white;
 }
 
-.details-button: hover {
-  background-color: #FFD8BE;
-  cursor: pointer;
-}
 
 #upcoming-programs #register:hover {
   background-color: #FFD8BE;
@@ -169,6 +165,11 @@ div {
   font-weight: bold;
   transition: all 0.2s ease;
   color: white;
+}
+
+.details-button:hover {
+  background-color: #FFD8BE;
+  cursor: pointer;
 }
 
 
