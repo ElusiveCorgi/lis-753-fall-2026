@@ -245,4 +245,9 @@ footer {
     display: grid; 
     grid-template-columns: repeat(3, 1fr); 
   }
+#confirmation-message {
+  border: 1px solid #1800a3;
+  background-color: ##B8B8FF;
+  }
+  
 }
