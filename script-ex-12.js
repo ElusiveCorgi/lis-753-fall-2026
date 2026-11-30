@@ -20,6 +20,7 @@ buttons.forEach(function(button) {
     const target = button.dataset.target;
     document.getElementById(target).style.display = "block";
   });
+
 });
 
 const form = document.querySelector("#registration-form");
@@ -31,7 +32,7 @@ form.addEventListener("submit", function(event) {
     const name = document.querySelector("#registration-name").value;
     const program = document.querySelector("#registration-program").value;
 ''
-    const message = "Thank you " + name + ", for registering for " + program + "!";
+    const message = "Thank you, " + name + ", for registering for " + program + "!";
 
     console.log(message);
 
