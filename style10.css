@@ -134,6 +134,11 @@ h3 {
   color: white;
 }
 
+nav input.details-button:hover {
+  background-color: #FFD8BE;
+  color: #1800a3;
+}
+
 #upcoming-programs #register:hover {
   background-color: #FFD8BE;
   cursor: pointer;
