@@ -36,5 +36,10 @@ form.addEventListener("submit", function(event) {
 
     console.log(message);
 
+    const confirmation = document.querySelector("#confirmation-message");
+
+    confirmation.textContent = message;
+
+    confirmation.hidden = false;
 
 });
