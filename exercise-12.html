@@ -121,18 +121,18 @@
         <article> 
           <h1>Register</h1> 
             <p>Choose a program to attend.</p> 
-          <form> 
+          <form id="registration-form">
             <div> 
               <label for="name"><strong>Your Name</strong></label> 
-              <input type="text" name="name" placeholder="Your Name"> 
+              <input type="text" name="name" placeholder="Your Name" id="registration-name" required> 
             </div> 
             <div> 
               <label for="email"><strong>Your Email</strong></label> 
-              <input type="email" name="email" placeholder="Your email"> 
+              <input type="email" name="email" placeholder="Your email" id="registration-email" required> 
             </div>
             <div> 
               <label for="program"><Strong>Program</Strong></label> 
-              <select name="program"> 
+              <select name="program" id="registration-program" required>
                 <option value="cybersecurity">Cybersecurity</option> 
                 <option value="empanadas-with-picadillo">Empanadas With Picadillo</option> 
                 <option value="night-writers-workshop">Night Writers Workshop</option> 
@@ -165,7 +165,7 @@
           </form> 
         </article>
       </section>
-    <script src="./script-ex-11.js"></script>
+    <script src="./script-ex-12.js"></script>
   </body>
   <footer>
     <div class="footer-item emblem-box"> 
