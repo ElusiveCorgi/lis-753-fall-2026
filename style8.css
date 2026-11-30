@@ -247,8 +247,9 @@ footer {
   }
 #confirmation-message {
   border: 1px solid #1800a3;
-  background-color: ##B8B8FF;
+  background-color: #white;
   padding: 25px 40px;
+  font-weight: bold;co
   animation: fade-in .3s ease-out;
   }
 
