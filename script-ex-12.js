@@ -21,3 +21,19 @@ buttons.forEach(function(button) {
     document.getElementById(target).style.display = "block";
   });
 });
+
+const form = document.querySelector("#registration-form");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.querySelector("#registration-name").value;
+    const program = document.querySelector("#registration-program").value;
+''
+    const message = "Thank you " + name + ", for registering for " + program + "!";
+
+    console.log(message);
+
+
+});
