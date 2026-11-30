@@ -245,13 +245,15 @@ footer {
     display: grid; 
     grid-template-columns: repeat(3, 1fr); 
   }
+
 #confirmation-message {
+  display: none;
   border: 1px solid #1800a3;
-  background-color: #white;
+  background-color: #ffffff; 
   padding: 25px 40px;
-  font-weight: bold;co
-  animation: fade-in .3s ease-out;
-  }
+  font-weight: bold;
+  animation: fade-in 0.3s ease-out;
+}
 
   @keyframes fade-in {
     from { opacity: 0; }
