@@ -24,6 +24,9 @@ buttons.forEach(function(button) {
 });
 
 const form = document.querySelector("#registration-form");
+const confirmation = document.querySelector("#confirmation-message");
+
+console.log(confirmation);
 
 form.addEventListener("submit", function(event) {
 
@@ -35,8 +38,6 @@ form.addEventListener("submit", function(event) {
     const message = "Thank you, " + name + ", for registering for " + program + "!";
 
     console.log(message);
-
-    const confirmation = document.querySelector("#confirmation-message");
 
     confirmation.textContent = message;
 
