@@ -249,6 +249,11 @@ footer {
   border: 1px solid #1800a3;
   background-color: ##B8B8FF;
   padding: 25px 40px;
+  animation: fade-in .3s ease-out;
   }
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
   
 }
